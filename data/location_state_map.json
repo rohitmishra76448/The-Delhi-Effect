@@ -1,0 +1,21 @@
+{
+  "Delhi": ["DL"],
+  "Maharashtra": ["MH", "MM"],
+  "Karnataka": ["KA"],
+  "Tamil Nadu": ["TN"],
+  "West Bengal": ["WB"],
+  "Uttar Pradesh": ["UP"],
+  "Haryana": ["HR"],
+  "Telangana": ["TS"],
+  "Andhra Pradesh": ["AP"],
+  "Rajasthan": ["RJ"],
+  "Gujarat": ["GJ"],
+  "Punjab": ["PB"],
+  "Kerala": ["KL"],
+  "Madhya Pradesh": ["MP"],
+  "Bihar": ["BR"],
+  "Odisha": ["OD"],
+  "Chhattisgarh": ["CG"],
+  "Jharkhand": ["JH"],
+  "Assam": ["AS"]
+}
