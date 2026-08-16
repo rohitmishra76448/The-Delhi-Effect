@@ -35,3 +35,25 @@ XGBoost was selected as the final model based on R² and RMSE. A follow-up check
 - **Visualization:** Matplotlib, Seaborn
 
 ## Repo Structure
+The-Delhi-Effect/
+├── app/                # Streamlit app ("Price Dekho")
+│   ├── app.py
+│   └── bg.png
+├── data/                # Feature reference data + cleaned dataset
+│   ├── brand_models_list.json
+│   ├── location_state_map.json
+│   └── cleaned_data.xlsx
+├── model/               # Trained pipeline (preprocessing + XGBoost)
+│   └── model.pkl
+└── notebook/            # Full EDA, feature engineering, and modeling workflow
+    └── capstone_final.ipynb
+
+## Running Locally
+
+```bash
+git clone https://github.com/rohitmishra76448/The-Delhi-Effect.git
+cd The-Delhi-Effect
+pip install -r requirements.txt
+cd app
+streamlit run app.py
+```
